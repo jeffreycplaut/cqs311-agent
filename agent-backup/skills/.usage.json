@@ -6,14 +6,14 @@
     "first_seen_at": null,
     "last_patched_at": null,
     "last_reused_patch_generation": 0,
-    "last_used_at": "2026-12-15T02:47:04.998279+00:00",
-    "last_viewed_at": "2026-12-15T02:47:04.995698+00:00",
+    "last_used_at": "2026-12-15T04:25:52.302697+00:00",
+    "last_viewed_at": "2026-12-15T04:25:52.298794+00:00",
     "patch_count": 0,
     "patch_generation": 0,
     "pinned": false,
     "state": "active",
-    "use_count": 1,
-    "view_count": 1
+    "use_count": 3,
+    "view_count": 3
   },
   "hermes-agent": {
     "archived_at": null,
@@ -38,13 +38,13 @@
     "first_seen_at": null,
     "last_patched_at": "2026-12-15T02:51:59.584846+00:00",
     "last_reused_patch_generation": 1,
-    "last_used_at": "2026-12-15T02:56:52.153926+00:00",
-    "last_viewed_at": "2026-12-15T02:56:52.151797+00:00",
+    "last_used_at": "2026-12-15T04:06:41.585676+00:00",
+    "last_viewed_at": "2026-12-15T04:06:41.581592+00:00",
     "patch_count": 1,
     "patch_generation": 1,
     "pinned": false,
     "state": "active",
-    "use_count": 5,
-    "view_count": 5
+    "use_count": 7,
+    "view_count": 7
   }
 }

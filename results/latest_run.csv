@@ -1,2 +1,2 @@
 case_id,ticker,fiscal_year,answer,reason,sector,current_ratio,debt_to_equity,interest_coverage,net_margin_pct,roa_pct,roe_pct,ocf_margin_pct
-MNST_001,MNST,2024,PASS,no red flags,Other,3.32,0.30,n/a,20.14,19.55,25.33,25.74
+HD,HD,2024,PASS,no red flags,Retail,1.11,13.48,9.27,9.28,15.40,222.98,12.42
