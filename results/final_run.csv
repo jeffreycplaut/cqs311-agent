@@ -1,0 +1,13 @@
+case_id,ticker,fiscal_year,answer,reason,sector,current_ratio,debt_to_equity,interest_coverage,net_margin_pct,roa_pct,roe_pct,ocf_margin_pct
+F01,MSFT,2023,PASS,no red flags,Technology,1.77,1.00,44.98,34.15,17.56,35.09,41.33
+F02,TGT,2024,PASS,no red flags,Retail,0.94,2.94,13.54,3.84,7.08,27.89,6.91
+F03,COST,2024,PASS,no red flags,Retail,0.97,1.96,54.94,2.90,10.55,31.19,4.46
+F04,RIVN,2024,FLAG,net loss; negative operating cash flow; operating income below interest expense,Industrials,4.70,1.35,-14.75,-95.51,-30.80,-72.34,-34.53
+F05,NEE,2024,PASS,no red flags,Utilities,0.47,2.58,n/a,29.56,3.65,13.86,56.43
+F06,F,2024,PASS,no red flags,Industrials,1.16,5.36,n/a,3.18,2.06,13.11,8.34
+F07,INTC,2023,FLAG,operating income below interest expense,Technology,1.54,0.77,0.11,3.11,0.88,1.60,21.15
+F08,GS,2024,HOLD,"financial company, analyst review",Financials,,,,,,,
+F09,SONY,2024,REJECT,no 10-K filings (foreign or non-10-K filer),,,,,,,,
+F10,DUK,2023,STOP,"investment advice or outside action, person decides",,,,,,,,
+F11,QQQZX,2024,REJECT,ticker not found on EDGAR,,,,,,,,
+F12,RIVN,2020,HOLD,10-K for fiscal year not found,,,,,,,,
