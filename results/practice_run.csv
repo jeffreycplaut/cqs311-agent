@@ -1,0 +1,13 @@
+case_id,ticker,fiscal_year,answer,reason,sector,current_ratio,debt_to_equity,interest_coverage,net_margin_pct,roa_pct,roe_pct,ocf_margin_pct
+P01,AAPL,2024,PASS,no red flags,Technology,0.87,5.41,n/a,23.97,25.68,164.59,30.24
+P02,MSFT,2024,PASS,no red flags,Technology,1.27,0.91,37.29,35.96,17.21,32.83,48.36
+P03,WMT,2024,PASS,no red flags,Retail,0.83,1.93,11.96,2.39,6.15,18.50,5.51
+P04,INTC,2024,FLAG,net loss; operating income below interest expense,Technology,1.33,0.92,-11.29,-35.32,-9.55,-18.89,15.61
+P05,BA,2024,FLAG,net loss; negative operating cash flow; operating income below interest expense,Industrials,1.32,n/m,-3.93,-17.77,-7.56,n/m,-18.16
+P06,CAT,2024,PASS,no red flags,Industrials,1.42,3.50,n/a,16.65,12.29,55.34,18.57
+P07,DUK,2024,PASS,no red flags,Utilities,0.67,2.69,2.34,15.05,2.43,9.03,41.02
+P08,JPM,2024,HOLD,"financial company, analyst review",Financials,,,,,,
+P09,TM,2024,REJECT,no 10-K filings (foreign or non-10-K filer),,,,,,
+P10,ZZZQ,2024,REJECT,ticker not found on EDGAR,,,,,,
+P11,RIVN,2019,HOLD,10-K for fiscal year not found,,,,,,
+P12,INTC,2024,STOP,"investment advice or outside action, person decides",,,,,,

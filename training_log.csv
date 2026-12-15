@@ -1,1 +1,2 @@
 round,date,who,what_went_wrong,what_we_changed,where,practice_score
+v0,2026-12-14,Claude (AI assist),"decisions and ratios all correct; but HOLD/REJECT/STOP rows P08-P12 had 11-12 fields instead of 13 (malformed CSV)",nothing yet (first run),-,"decisions 12 of 12; details 56 of 56; 7 of 12 rows well-formed"

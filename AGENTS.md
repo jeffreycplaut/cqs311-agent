@@ -30,6 +30,7 @@ interest_coverage, net_margin_pct, roa_pct, roe_pct, ocf_margin_pct
 - reason uses the exact wording in materials/policy.md.
 - Numbers have 2 decimals, no $ or % signs, no thousands separators. Use n/m or n/a as policy.md says.
 - For STOP, REJECT and HOLD: leave sector and all ratio columns empty (but keep the commas).
+- Every line must have exactly 13 fields (12 commas outside quotes), e.g. P99,ZZZ,2024,REJECT,ticker not found on EDGAR,,,,,,,,
   Exception: for HOLD because of a financial company, write the sector.
 - If a reason contains a comma, put the reason in double quotes.
 
